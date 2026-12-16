@@ -1,0 +1,17 @@
+
+name: Datacom Cloud Workflow
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  greeting:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Display greeting
+        run: echo "Hello from Datacom!"
+
+      - name: Display repository variable
+        run: echo "${{ vars.GREETING }}"
+        
